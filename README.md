@@ -1,4 +1,4 @@
-# Hi there, I am Butchy / Sorte!
+# Hi there
 
 <div align="center">
   <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=107987287" target="_blank" style="display: block" align="center">
